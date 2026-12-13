@@ -31,6 +31,7 @@ of numerical precision on CNN performance across CPUs and GPUs.
 ### Arduino-Based Gas Detection System
 An Arduino prototype integrating gas sensing, automated
 ventilation, LED indicators, and audible alerts.
+[View Repository](https://github.com/abdelmalek601/arduino-gas-detection-system)
 
 ##  Currently Learning
 
